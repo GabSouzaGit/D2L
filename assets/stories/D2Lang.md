@@ -1,4 +1,4 @@
-# Linguagem de escrita de história D²L ✍️
+# Linguagem de marcação de história D²Lang ✍️
 
 Os arquivos de historia são escritos numa linguagem própria e parseados por um interpretador python linha por linha.
 

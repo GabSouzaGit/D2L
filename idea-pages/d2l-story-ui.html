@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09090d">
+  <title>D²L — Leitor de histórias</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --page: #09090d;
+      --panel: #111116;
+      --panel-border: #202027;
+      --text: #f4f2f7;
+      --muted: #96939f;
+      --line: #373640;
+      --diana: #f08fc7;
+      --dena: #c29aef;
+      --lacey: #7bd8d3;
+      --accent: #c29aef;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: clamp(18px, 5vw, 64px) 18px;
+      display: grid;
+      place-items: center;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(104, 66, 139, .10), transparent 52%),
+        var(--page);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+
+    .story-card {
+      width: min(100%, 960px);
+      padding: clamp(22px, 5vw, 48px);
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: 28px;
+      box-shadow: 0 24px 90px rgba(0, 0, 0, .28);
+    }
+
+    .story-header {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      padding-bottom: 32px;
+      border-bottom: 2px solid var(--line);
+    }
+
+    .story-mark {
+      width: 88px;
+      height: 88px;
+      flex: 0 0 auto;
+      display: grid;
+      place-items: center;
+      border-radius: 20px;
+      background: #30213f;
+      color: var(--dena);
+    }
+
+    .story-mark svg { width: 38px; height: 38px; }
+
+    .heading-group { min-width: 0; }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.45rem, 4vw, 2.35rem);
+      line-height: 1.2;
+      letter-spacing: -.035em;
+      font-weight: 750;
+    }
+
+    .episode-meta {
+      margin: 9px 0 0;
+      color: var(--muted);
+      font-size: clamp(.95rem, 2.5vw, 1.3rem);
+    }
+
+    .story-type {
+      margin-left: auto;
+      align-self: flex-start;
+      padding: 7px 18px;
+      border-radius: 999px;
+      background: #2b1d39;
+      color: var(--dena);
+      font-size: .98rem;
+      font-weight: 650;
+      letter-spacing: .04em;
+    }
+
+    .story-content {
+      padding-top: clamp(28px, 5vw, 48px);
+    }
+
+    .narration {
+      max-width: 76ch;
+      margin: 0 0 42px;
+      color: #c9c6d1;
+      font-size: clamp(1.12rem, 2.6vw, 1.65rem);
+      font-style: italic;
+      line-height: 1.8;
+    }
+
+    .dialogue {
+      margin: 0 0 24px;
+      padding: 4px 0 4px 24px;
+      border-left: 5px solid var(--speaker-color);
+    }
+
+    .speaker {
+      display: block;
+      margin: 0 0 12px;
+      color: var(--speaker-color);
+      font-size: clamp(1.15rem, 2.7vw, 1.55rem);
+      font-weight: 700;
+    }
+
+    .line {
+      margin: 0;
+      font-size: clamp(1.1rem, 2.7vw, 1.65rem);
+      line-height: 1.65;
+    }
+
+    .dena { --speaker-color: var(--dena); }
+    .diana { --speaker-color: var(--diana); }
+    .lacey { --speaker-color: var(--lacey); }
+
+    .wait {
+      margin: 0 0 24px;
+      color: #777480;
+      font-size: clamp(.95rem, 2.2vw, 1.2rem);
+      letter-spacing: .015em;
+    }
+
+    .story-footer {
+      display: flex;
+      justify-content: flex-end;
+      padding-top: 6px;
+    }
+
+    .continue {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      color: #b9b5c4;
+      font-size: 1.05rem;
+      text-decoration: none;
+      transition: color .18s ease;
+    }
+
+    .continue svg { width: 24px; height: 24px; color: var(--dena); }
+    .continue:hover, .continue:focus-visible { color: #fff; }
+    .continue:focus-visible { outline: 2px solid var(--dena); outline-offset: 6px; border-radius: 4px; }
+
+    @media (max-width: 600px) {
+      body { padding: 14px; align-items: start; }
+      .story-card { padding: 22px 19px; border-radius: 20px; }
+      .story-header { gap: 14px; padding-bottom: 24px; flex-wrap: wrap; }
+      .story-mark { width: 58px; height: 58px; border-radius: 15px; }
+      .story-mark svg { width: 28px; height: 28px; }
+      .story-type { margin-left: auto; padding: 5px 11px; font-size: .78rem; }
+      .heading-group { flex: 1 1 calc(100% - 78px); }
+      .story-content { padding-top: 28px; }
+      .narration { margin-bottom: 32px; line-height: 1.7; }
+      .dialogue { padding-left: 16px; border-left-width: 4px; margin-bottom: 20px; }
+      .speaker { margin-bottom: 6px; }
+      .story-footer { padding-top: 14px; }
+      .continue { font-size: .95rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="story-card" aria-labelledby="story-title">
+    <header class="story-header">
+      <div class="story-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3.5" y="3.5" width="17" height="17" rx="3.2"></rect>
+          <path d="m8.5 9 3 3-3 3M13.5 15h3"></path>
+        </svg>
+      </div>
+      <div class="heading-group">
+        <h1 id="story-title">D²L — Temporada 1</h1>
+        <p class="episode-meta">EPISÓDIO 03 · 23:48</p>
+      </div>
+      <span class="story-type">STORY</span>
+    </header>
+
+    <section class="story-content" aria-label="Trecho da história">
+      <p class="narration">
+        O apartamento estava silencioso. A única luz vinha do monitor no quarto de Dena.
+      </p>
+
+      <article class="dialogue dena">
+        <span class="speaker">Dena</span>
+        <p class="line">— Diana? Você ainda está acordada?</p>
+      </article>
+
+      <p class="wait">[ WAIT 1200 ms ]</p>
+
+      <article class="dialogue diana">
+        <span class="speaker">Diana</span>
+        <p class="line">— Tô... aconteceu alguma coisa?</p>
+      </article>
+
+      <article class="dialogue dena">
+        <span class="speaker">Dena</span>
+        <p class="line">— Não. Só queria saber se você ainda estava acordada.</p>
+      </article>
+
+      <p class="narration">
+        Dena hesitou por um instante, olhando para a luz azulada do monitor antes de continuar.
+      </p>
+
+      <article class="dialogue diana">
+        <span class="speaker">Diana</span>
+        <p class="line">— Você tá estranha. Quer conversar?</p>
+      </article>
+    </section>
+
+    <footer class="story-footer">
+      <a class="continue" href="#story-title" aria-label="Continuar história (demonstração visual)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"></circle>
+          <path d="m10 8 6 4-6 4z"></path>
+        </svg>
+        <span>Continuar história</span>
+      </a>
+    </footer>
+  </main>
+</body>
+</html>

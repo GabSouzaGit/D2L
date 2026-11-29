@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D²L — Story Mode</title>
+<style>
+:root{color-scheme:dark;--bg:#0a0a0f;--panel:#111117;--line:#2b2935;--text:#f4f1f8;--muted:#9994a5;--pink:#f08fc7;--purple:#c29aef;--cyan:#7bd8d3}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#54356a33,transparent 35rem),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.topbar{height:72px;padding:0 clamp(18px,4vw,60px);display:flex;align-items:center;gap:28px;border-bottom:1px solid #ffffff12;background:#0a0a0fdd}.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.2rem;white-space:nowrap}.mark{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#30213f;color:var(--purple);border:1px solid #49335e;font-size:.8rem}.nav{display:flex;gap:24px;color:var(--muted);font-size:.9rem}.nav a:first-child{color:var(--text)}.status{margin-left:auto;color:var(--muted);font-size:.82rem}.dot{display:inline-block;width:7px;height:7px;background:var(--cyan);border-radius:50%;margin-right:8px}
+.layout{width:min(1450px,100%);margin:auto;padding:30px clamp(18px,4vw,60px) 48px;display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:clamp(24px,4vw,56px);align-items:start}.main{min-width:0}.crumb{color:var(--muted);font-size:.82rem;margin-bottom:24px}.crumb span{color:#d3ccdc}.eyebrow{color:var(--purple);font-size:.72rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase;display:flex;gap:10px;align-items:center;margin-bottom:9px}.pill{padding:4px 10px;border-radius:999px;background:#261c31;border:1px solid #43334f}.title{font-size:clamp(2rem,4vw,3.25rem);line-height:1.1;letter-spacing:-.05em;margin:0;font-weight:780}.subtitle{color:var(--muted);margin:12px 0 0}.meta{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:.82rem;padding:21px 0;border-bottom:1px solid var(--line)}
+.scene{position:relative;isolation:isolate;overflow:hidden;min-height:190px;margin-top:25px;border:1px solid #373040;border-radius:18px;display:flex;align-items:flex-end;background:linear-gradient(90deg,#0b0a10f5,#0b0a10b8 48%,#0b0a1030),linear-gradient(0deg,#0b0a10bb,transparent 80%),radial-gradient(ellipse at 78% 24%,#6c4c8a,#292238 30%,#171621 68%,#101016)}.scene:before{content:"";position:absolute;z-index:-1;width:180px;height:250px;right:13%;bottom:-100px;border:1px solid #655080;border-radius:90px 90px 8px 8px;background:linear-gradient(145deg,#302b49,#101016);opacity:.7}.scene:after{content:"";position:absolute;z-index:-1;right:8%;top:24px;width:65px;height:65px;border-radius:50%;background:#d4b7f0;opacity:.12;box-shadow:0 0 75px 35px #c29aef18}.scene-caption{max-width:650px;padding:24px 28px}.scene-label{color:#d4b7f0;font-size:.69rem;font-weight:750;letter-spacing:.15em;text-transform:uppercase}.scene-caption p{margin:8px 0 0;color:#ded8e8;font-style:italic;font-size:clamp(1rem,2vw,1.2rem);line-height:1.65}
+.reading{padding:30px 10px 0}.section-label{display:flex;gap:10px;align-items:center;color:var(--muted);font-size:.68rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;margin-bottom:23px}.section-label:after{content:"";height:1px;flex:1;background:var(--line)}.dialogue{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;margin-bottom:23px}.avatar{width:43px;height:43px;display:grid;place-items:center;border-radius:14px;color:var(--speaker);background:color-mix(in srgb,var(--speaker) 13%,#111117);border:1px solid color-mix(in srgb,var(--speaker) 55%,transparent);font-weight:800;font-size:.8rem}.dena{--speaker:var(--purple)}.diana{--speaker:var(--pink)}.lacey{--speaker:var(--cyan)}.speaker-line{display:flex;align-items:baseline;gap:10px;margin-bottom:4px}.speaker{font-weight:750;color:var(--speaker);font-size:.97rem}.note{color:#6f6b7b;font-size:.73rem}.dialogue p{margin:0;color:#e8e4ed;font-size:clamp(1rem,1.8vw,1.13rem);line-height:1.8;max-width:70ch}.wait{margin:0 0 25px 58px;display:flex;gap:10px;align-items:center;color:#777181;font: .76rem ui-monospace,monospace}.wait:before{content:"";width:25px;height:1px;background:#50445d}
+.controls{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:18px;margin-top:30px;padding:16px 0 4px;border-top:1px solid var(--line);background:linear-gradient(180deg,#0a0a0fdc,#0a0a0f 35%);backdrop-filter:blur(12px)}.progress{min-width:130px;max-width:260px;flex:1}.progress-label{display:flex;justify-content:space-between;color:var(--muted);font-size:.72rem;margin-bottom:7px}.track,.mini-track{height:4px;border-radius:99px;background:#302b39;overflow:hidden}.fill{height:100%;width:38%;background:linear-gradient(90deg,var(--purple),var(--pink))}.actions{display:flex;gap:10px;align-items:center}.icon-btn{height:42px;width:42px;border:1px solid var(--line);border-radius:13px;background:#14131b;color:#c9c3d3;font-size:1.1rem}.continue{display:flex;gap:10px;align-items:center;padding:11px 17px;border:1px solid #6a4d83;border-radius:13px;background:#30213f;color:#ead9fb;font-weight:700;font-size:.9rem}.continue:hover{background:#3b294d}
+.sidebar{position:sticky;top:22px;padding-top:40px}.panel{padding:18px;border:1px solid var(--line);border-radius:16px;background:#111117c9;margin-bottom:14px}.panel h2{font-size:.87rem;margin:0 0 15px}.stat{font-size:.78rem;color:var(--muted)}.stat strong{display:block;font-size:1.5rem;color:var(--text);letter-spacing:-.04em}.mini-track{margin-top:12px}.mini-track span{display:block;width:38%;height:100%;background:var(--purple)}.hint{color:#777181;font-size:.69rem;margin-top:12px}.characters{display:grid;gap:13px}.character{display:flex;align-items:center;gap:10px}.character .avatar{width:35px;height:35px;border-radius:11px;font-size:.68rem}.name{font-size:.8rem;font-weight:700}.role{font-size:.7rem;color:var(--muted)}.description{font-size:.79rem;line-height:1.65;color:var(--muted);margin:0}.description strong{color:#d3ccdc}
+@media(max-width:950px){.layout{grid-template-columns:1fr}.sidebar{position:static;padding-top:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.panel{margin:0}.panel:last-child{grid-column:1/-1}}
+@media(max-width:620px){.topbar{height:62px;padding-inline:16px}.nav{display:none}.status{font-size:0}.layout{padding:22px 16px 30px;gap:28px}.crumb{margin-bottom:19px}.meta{gap:12px;padding:17px 0}.scene{min-height:165px;border-radius:14px;margin-top:20px}.scene-caption{padding:20px}.scene:before{right:3%}.reading{padding:26px 0 0}.dialogue{grid-template-columns:37px minmax(0,1fr);gap:11px}.avatar{width:37px;height:37px;border-radius:12px}.wait{margin-left:48px}.controls{flex-wrap:wrap}.progress{order:2;flex-basis:100%;max-width:none}.actions{margin-left:auto}.sidebar{grid-template-columns:1fr}.panel:last-child{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="mark">D²L</span><span>D²L <span style="color:var(--muted);font-weight:500">/ histórias</span></span></a>
+  <nav class="nav" aria-label="Navegação"><a href="#">Início</a><a href="#">Histórias</a><a href="#">Personagens</a></nav>
+  <div class="status"><span class="dot"></span>Modo leitura</div>
+</header>
+<div class="layout">
+<main class="main">
+  <div class="crumb">Biblioteca　›　Temporada 1　›　<span>O peso do silêncio</span></div>
+  <div class="eyebrow"><span class="pill">Story Mode</span><span>Temporada 01 · Episódio 03</span></div>
+  <h1 class="title">O peso do silêncio</h1>
+  <p class="subtitle">Às vezes, até quem parece ter todas as respostas precisa conversar.</p>
+  <div class="meta"><span>◷　23:48</span><span>▤　Leitura narrativa</span><span>✧　Cena 04 de 11</span></div>
+  <section class="scene" aria-label="Cenário: quarto de Dena à noite"><div class="scene-caption"><div class="scene-label">✦　Quarto de Dena · Noite</div><p>O apartamento estava silencioso. A única luz vinha do monitor no quarto de Dena.</p></div></section>
+  <section class="reading" aria-label="História">
+    <div class="section-label">Cena 04 · Diálogo</div>
+    <article class="dialogue dena"><div class="avatar">DE</div><div><div class="speaker-line"><span class="speaker">Dena</span><span class="note">no quarto</span></div><p>— Diana? Você ainda está acordada?</p></div></article>
+    <div class="wait">WAIT · 1200 ms</div>
+    <article class="dialogue diana"><div class="avatar">DI</div><div><div class="speaker-line"><span class="speaker">Diana</span><span class="note">sonolenta</span></div><p>— Tô... aconteceu alguma coisa?</p></div></article>
+    <article class="dialogue dena"><div class="avatar">DE</div><div><div class="speaker-line"><span class="speaker">Dena</span></div><p>— Não. Só queria saber se você ainda estava acordada.</p></div></article>
+    <article class="dialogue diana"><div class="avatar">DI</div><div><div class="speaker-line"><span class="speaker">Diana</span></div><p>— Você tá estranha. Quer conversar?</p></div></article>
+    <div class="controls">
+      <div class="progress"><div class="progress-label"><span>Progresso do episódio</span><span>38%</span></div><div class="track"><div class="fill"></div></div></div>
+      <div class="actions"><button class="icon-btn" aria-label="Opções de leitura" title="Opções de leitura">⋯</button><a class="continue" href="#fim">Continuar　→</a></div>
+    </div>
+    <div id="fim"></div>
+  </section>
+</main>
+<aside class="sidebar" aria-label="Informações do episódio">
+  <section class="panel"><h2>↗　Sua leitura</h2><div class="stat"><strong>38%</strong>do episódio concluído</div><div class="mini-track"><span></span></div><div class="hint">Espaço · continuar　 /　 Esc · menu</div></section>
+  <section class="panel"><h2>♧　Nesta cena</h2><div class="characters">
+    <div class="character"><div class="avatar dena">DE</div><div><div class="name">Dena</div><div class="role">Tentando iniciar uma conversa</div></div></div>
+    <div class="character"><div class="avatar diana">DI</div><div><div class="name">Diana</div><div class="role">Acabou de acordar</div></div></div>
+  </div></section>
+  <section class="panel"><h2>✧　Sobre o episódio</h2><p class="description"><strong>O peso do silêncio</strong> explora aqueles momentos em que uma pergunta simples esconde algo difícil de dizer.</p></section>
+</aside>
+</div>
+</body>
+</html>

@@ -1,5 +1,0 @@
-characters
-cli
-images
-lore
-musics
