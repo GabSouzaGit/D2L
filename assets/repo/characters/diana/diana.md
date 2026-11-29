@@ -85,3 +85,59 @@ Só não é muito boa com ritmos.
 Diana escreve esporadicamente também. 
 Ela imagina muitas cenas, personagens, ideias, 
 dramas... tudo. E adora por isso para um texto.
+
+## Emprego e trajetória
+* Diana entra no primeiro emprego como ajudante geral numa cozinha do 
+centro, fazendo de tudo: cozinhandoi, limpando, atendendo e servindo clientes, etc.
+
+* É um emprego bem desgastante e cansativo. Ela vai ter que lidar 
+com conflitos, cobranças e situações particulamente dificeis que confrontariam
+com a gentileza dela e a ajudariam a se impor mais.
+
+* Nesse processo, ela descobre sua aptidão e amor pela musica, e decide ingressar
+numa licenciatura, desejando se tornar professora de musica.
+
+* Ela fica no restaurante por 5 meses e sai, entrando em outros para conseguir
+pagar o curso e se desenvolver no que realmente deseja.
+
+### Oportunidade narrativa *(analise da IA)*
+Aqui está a minha parte favorita da proposta.
+
+Diana começa como alguém bastante delicada, sensível e sentimental. 
+Isso não significa que seja incapaz, mas significa que determinadas situações 
+podem afetá-la muito mais profundamente.
+
+No restaurante, ela vai encontrar situações que não podem ser resolvidas simplesmente sendo gentil.
+
+Imagine algumas possibilidades:
+- Um cliente que reclama agressivamente de um pedido.
+- Um colega que tenta transferir suas responsabilidades para ela.
+- Um supervisor que cobra resultados sem oferecer orientação.
+- Um dia particularmente movimentado em que tudo parece dar errado.
+- Uma situação em que ela precisa dizer não, mesmo sabendo que alguém ficará descontente.
+E aqui existe algo que considero essencial:
+
+O desenvolvimento de Diana não deveria transformá-la em uma pessoa fria ou insensível.
+
+Ela não precisa perder sua delicadeza para aprender a se impor.
+
+Ela pode continuar sendo a garota sentimental que conhecemos, mas aprender que ser gentil não 
+significa aceitar tudo.
+
+Isso é um amadurecimento muito mais interessante.
+Sobre a carreira musical
+Eu gosto muito de a docência ser o objetivo final dela.
+
+Podemos trabalhar com duas possibilidades:
+- Licenciatura em Música: um caminho de formação voltado à docência, especialmente no ensino formal.
+- Formação técnica ou especializada: cursos de instrumento, teoria musical, percepção, pedagogia 
+musical e outras qualificações para atuar com aulas particulares ou em escolas de música.
+
+A escolha dependerá de como queremos representar a formação dela e o tipo de instituição em 
+que pretende trabalhar.
+
+E gosto de pensar que Diana não necessariamente será uma professora 
+famosa ou uma grande musicista. Ela pode simplesmente encontrar satisfação 
+em ensinar alguém a tocar seu primeiro instrumento.
+
+Isso combina muito com ela.

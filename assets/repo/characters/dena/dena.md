@@ -6,7 +6,7 @@
 * **Altura:** 1.67
 
 <div style="display: flex;justify-content: center;">
-    <img src="Dena.png" alt="Descrição da imagem" style="height: 300px; aspect-ratio:1:1"/>
+    <img src="Dena.jpeg" alt="Descrição da imagem" style="height: 300px; aspect-ratio:1:1"/>
 </div>
 
 ## Informações básicas e relacionamentos
@@ -14,6 +14,7 @@
 dela quase como um mãe.
 * Também aprendeu a gostar muito de Lacey, mas
 rivaliza/atrita em certos momentos com ela.
+* Ama o chocolate D2Milk
 
 ## Aparência
 ~ Tem cabelos curtos num tom roxo e num formato  
@@ -107,3 +108,25 @@ quantidades certas, nos temperos certos... tudo
 para ficar o mais gostoso possivel. Também gosta
 de testar novas combinações de sabores e 
 temperos.
+
+## Emprego e trajetória
+* Dena está aproximadamente a 6 meses num cargo de
+auxiliar administrativa numa empresa de produção ou
+logística
+
+* Ela tem uma grande aptidão com sistemas de informação
+e máquinas, e decide estudar para ingressar numa area
+de TI da empresa.
+
+### Oportunidade narrativa *(analise da IA)*
+Dena tem uma vantagem: ela é disciplinada e sabe planejar.
+
+Mas isso também pode se tornar um problema. Ela pode estabelecer metas muito rígidas, frustrar-se 
+quando não consegue cumpri-las e começar a tratar seu desenvolvimento como uma obrigação.
+
+Acho interessante que ela descubra que competência profissional não significa precisar ser 
+perfeita o tempo inteiro.
+
+E existe uma possibilidade muito boa: ela começar a ajudar colegas com pequenos 
+problemas de informática antes mesmo de conseguir sua transferência. Isso 
+pode fazer seu interesse por TI aparecer naturalmente na narrativa.

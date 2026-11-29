@@ -15,6 +15,9 @@ relação de experiencias.
 * Gosta de Dena também, tentando faze-la ser menos
 rigida com a vida.
 
+Ela tem **motefobia.** Uma condição que faz Lacey ter um medo
+irracional de mariposas.
+
 ## Aparência
 ~ Tem cabelos curtos num tom azul-turquesa e num 
 formato mais repicado e rebelde, despojado.
@@ -85,3 +88,42 @@ Ela só pega e vai.
 
 Tanto que, geralmente, ela vai para o apartamento 
 de Dena e Diana de bicicleta.
+
+## Emprego e trajetória
+* Vem de uma trajetória de empregos dentro da área do comércio,
+não ficando mais do que 5 meses em cada um deles por insatisfações
+próprias e rotatividade do mercado.
+
+* No encontro com as meninas, Lacey está num emprego como
+operadora de telemarketing, que ela pessoalmente odeia.
+
+* Ela posteriormente sai desse emprego, e ingressa numa grande empresa
+varejista, trabalhando consistentemente e pacientemente para gaugar
+posições como vendedora sênior.
+
+### Oportunidade narrativa *(analise da IA)*
+KKKKKK, telemarketing é uma escolha muito boa para ela.
+
+Imagine a Lacey, que normalmente não tem dificuldade nenhuma para conversar, tendo 
+que ouvir um cliente reclamar durante quinze minutos porque uma cobrança veio errada.
+
+E ela não pode simplesmente responder o que está pensando. ☠️
+
+Temos um contraste interessante: Lacey é comunicativa por natureza, mas o 
+trabalho transforma a comunicação em uma obrigação controlada por scripts, metas e supervisores.
+
+Isso pode explorar três aspectos:
+- Autocontrole: aprender a não reagir impulsivamente.
+- Persistência: entender que nem toda dificuldade significa que precisa abandonar algo.
+- Maturidade profissional: perceber que estabilidade também exige tolerância, comprometimento e responsabilidade.
+Gosto especialmente da ideia de Dena participar desse processo.
+
+Dena poderia ajudá-la a preparar currículos, procurar vagas, organizar entrevistas e até 
+dar conselhos sobre comportamento profissional.
+
+Mas existe uma nuance que eu preservaria: Dena não 
+deve simplesmente ensinar Lacey a suportar qualquer 
+ambiente ruim. Ela deve ajudá-la a distinguir um emprego 
+que exige amadurecimento de um emprego que realmente não vale a pena.
+
+Essa diferença é importante.
